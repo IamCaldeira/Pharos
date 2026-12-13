@@ -8,6 +8,12 @@
 
 Sistema para **automatizar a vistoria visual dos veículos e máquinas** da frota municipal da Prefeitura de Caldeira de Minas. O objetivo é tornar o levantamento mais **rápido**, **padronizado** e **organizado**: cada vistoria segue o mesmo roteiro, os dados e as fotos vão direto do celular para o notebook, e os relatórios saem prontos.
 
+<p align="center">
+  <a href="https://iamcaldeira.github.io/simulador-pharos/index.html">
+    <img src="assets/readme/simulador-pharos.svg" alt="Acessar o simulador interativo do Pharos" width="72%">
+  </a>
+</p>
+
 ![Painel do Pharos com os cartões de andamento, o progresso por secretaria e o QR Code para conectar o aplicativo](assets/capturas/02-painel.png)
 
 > As capturas usam dados fictícios, criados só para demonstração: placas, patrimônios e pessoas não existem. As fotos são de um Fiat Cronos real, publicadas no Wikimedia Commons, com a placa verdadeira coberta por uma placa fictícia (veja os [créditos](#créditos-das-fotos)).

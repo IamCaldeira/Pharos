@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 112" width="760" height="112" role="img" aria-label="Acessar o simulador interativo do Pharos">
+  <rect x="3" y="3" width="754" height="106" rx="14" fill="#0b3d6b" stroke="#f9a825" stroke-width="4"/>
+  <path d="M22 18h18M22 18v18M738 94h-18M738 94V76" fill="none" stroke="#f9a825" stroke-width="3"/>
+  <circle cx="87" cy="56" r="29" fill="#f9a825"/>
+  <path d="M82 42v28l22-14z" fill="#0b3d6b"/>
+  <text x="132" y="50" font-family="'Segoe UI', 'Open Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">EXPERIMENTE O SIMULADOR</text>
+  <text x="132" y="78" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="1.5" fill="#f9a825">PHAROS · VISTORIA INTERATIVA</text>
+  <path d="M690 48h28m-11-11 11 11-11 11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
